@@ -212,3 +212,9 @@ roguelite 数值体系——alloy.trpg（D&D 三宝书 + GURPS Basic Set）无�
 按「只接同构原语、绝不破坏行为契约」原则**不接入**（记账声明）。
 将来若引入 d20/3d6 检定：`from alloy.trpg import roll_3d6, gurps_success_chance`
 （接入模式参照 running-group-simulator 的 `core/dice.py`）。
+
+## 许可
+
+- MIT，见 [LICENSE](LICENSE)。
+
+<!-- 补写记账：tavern-rogue · 本段由 allin 仓 tools/publish_area_license_fields.py 依据本仓 LICENSE 文件实读补写 -->
