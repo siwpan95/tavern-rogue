@@ -1,0 +1,12 @@
+# 知识资产声明 —— tavern-rogue 仓（S4 批量起草 2026-12-06；role/资产为机器草稿，待核）
+schema: pkm/entry/v0
+repo: tavern-rogue
+role: 基于 D&D SRD 的 Roguelike 自走棋游戏（pygame-ce 图形界面）
+owner: SIWPAN
+assets:
+  - path: docs/*.md
+    kind: record
+    freshness: never
+    expires: never
+knowledge:
+  toolkit: none
